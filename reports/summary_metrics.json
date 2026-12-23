@@ -1,0 +1,699 @@
+{
+  "cleaning_audit": {
+    "raw_rows": 8807,
+    "raw_columns": 12,
+    "whitespace_cells_fixed": {
+      "title": 5,
+      "date_added": 88,
+      "description": 9
+    },
+    "duration_in_rating_repaired": [
+      "s5542",
+      "s5795",
+      "s5814"
+    ],
+    "excel_titles_repaired": [
+      {
+        "show_id": "s5964",
+        "title": "Oct-01"
+      },
+      {
+        "show_id": "s5965",
+        "title": "Feb-09"
+      },
+      {
+        "show_id": "s5966",
+        "title": "22-Jul"
+      },
+      {
+        "show_id": "s5967",
+        "title": "15-Aug"
+      }
+    ],
+    "country_comma_cleaned": 7,
+    "listed_in_comma_cleaned": 0,
+    "director_comma_cleaned": 0,
+    "cast_comma_cleaned": 2,
+    "exact_duplicates_removed": [
+      {
+        "show_id": "s5965",
+        "type": "TV Show",
+        "title": "February 9",
+        "release_year": 2018
+      },
+      {
+        "show_id": "s5966",
+        "type": "Movie",
+        "title": "22 July",
+        "release_year": 2018
+      },
+      {
+        "show_id": "s5967",
+        "type": "Movie",
+        "title": "15 August",
+        "release_year": 2019
+      },
+      {
+        "show_id": "s6530",
+        "type": "Movie",
+        "title": "Consequences",
+        "release_year": 2014
+      }
+    ],
+    "readded_title_rows_flagged": 6,
+    "language_variant_rows_flagged": 33,
+    "negative_lag_rows_flagged": 14,
+    "cleaned_rows": 8803,
+    "cleaned_columns": 36,
+    "retention_pct": 99.95
+  },
+  "bias_audit": {
+    "raw_rows": 8807,
+    "cleaned_rows": 8803,
+    "legacy_rows": 5186,
+    "legacy_rows_dropped": 3621,
+    "legacy_dropped_pct": 41.12,
+    "cleaned_retention_pct": 99.95,
+    "type_comparison": {
+      "Movie": {
+        "raw_n": 6131,
+        "raw_pct": 69.62,
+        "cleaned_n": 6128,
+        "cleaned_pct": 69.61,
+        "legacy_n": 5039,
+        "legacy_pct": 97.17,
+        "legacy_dropped_pct": 17.81
+      },
+      "TV Show": {
+        "raw_n": 2676,
+        "raw_pct": 30.38,
+        "cleaned_n": 2675,
+        "cleaned_pct": 30.39,
+        "legacy_n": 147,
+        "legacy_pct": 2.83,
+        "legacy_dropped_pct": 94.51
+      }
+    },
+    "missingness_by_type": {
+      "director": {
+        "total_missing": 2634,
+        "total_pct": 29.91,
+        "movie_pct": 3.07,
+        "tv_show_pct": 91.41
+      },
+      "cast": {
+        "total_missing": 825,
+        "total_pct": 9.37,
+        "movie_pct": 7.75,
+        "tv_show_pct": 13.08
+      },
+      "country": {
+        "total_missing": 831,
+        "total_pct": 9.44,
+        "movie_pct": 7.18,
+        "tv_show_pct": 14.61
+      },
+      "date_added": {
+        "total_missing": 10,
+        "total_pct": 0.11,
+        "movie_pct": 0.0,
+        "tv_show_pct": 0.37
+      },
+      "rating": {
+        "total_missing": 4,
+        "total_pct": 0.05,
+        "movie_pct": 0.03,
+        "tv_show_pct": 0.07
+      },
+      "duration": {
+        "total_missing": 3,
+        "total_pct": 0.03,
+        "movie_pct": 0.05,
+        "tv_show_pct": 0.0
+      }
+    },
+    "release_year_skewness": -3.446,
+    "release_year_kurtosis": 16.224,
+    "legacy_zscore_classics_dropped": 146,
+    "legacy_zscore_cutoff_year": 1983,
+    "top_distorted_genres": {
+      "Dramas": {
+        "clean_pct": 27.54,
+        "legacy_pct": 42.79,
+        "diff_pp": 15.25,
+        "rel_change_pct": 55.39
+      },
+      "International TV Shows": {
+        "clean_pct": 15.34,
+        "legacy_pct": 1.68,
+        "diff_pp": -13.66,
+        "rel_change_pct": -89.06
+      },
+      "International Movies": {
+        "clean_pct": 31.25,
+        "legacy_pct": 44.49,
+        "diff_pp": 13.23,
+        "rel_change_pct": 42.35
+      },
+      "Comedies": {
+        "clean_pct": 19.0,
+        "legacy_pct": 29.23,
+        "diff_pp": 10.23,
+        "rel_change_pct": 53.82
+      },
+      "TV Dramas": {
+        "clean_pct": 8.66,
+        "legacy_pct": 1.0,
+        "diff_pp": -7.65,
+        "rel_change_pct": -88.42
+      },
+      "TV Comedies": {
+        "clean_pct": 6.6,
+        "legacy_pct": 0.58,
+        "diff_pp": -6.02,
+        "rel_change_pct": -91.24
+      },
+      "Independent Movies": {
+        "clean_pct": 8.58,
+        "legacy_pct": 13.98,
+        "diff_pp": 5.4,
+        "rel_change_pct": 63.0
+      },
+      "Action & Adventure": {
+        "clean_pct": 9.76,
+        "legacy_pct": 14.69,
+        "diff_pp": 4.94,
+        "rel_change_pct": 50.58
+      },
+      "Kids' TV": {
+        "clean_pct": 5.12,
+        "legacy_pct": 0.25,
+        "diff_pp": -4.87,
+        "rel_change_pct": -95.11
+      },
+      "Crime TV Shows": {
+        "clean_pct": 5.34,
+        "legacy_pct": 0.73,
+        "diff_pp": -4.61,
+        "rel_change_pct": -86.28
+      }
+    },
+    "key_country_distortions": {
+      "United States": {
+        "clean_pct": 41.91,
+        "legacy_pct": 46.61,
+        "diff_pp": 4.7,
+        "rel_change_pct": 11.22
+      },
+      "India": {
+        "clean_pct": 11.87,
+        "legacy_pct": 17.43,
+        "diff_pp": 5.56,
+        "rel_change_pct": 46.84
+      },
+      "United Kingdom": {
+        "clean_pct": 9.16,
+        "legacy_pct": 9.14,
+        "diff_pp": -0.02,
+        "rel_change_pct": -0.17
+      },
+      "Japan": {
+        "clean_pct": 3.61,
+        "legacy_pct": 2.37,
+        "diff_pp": -1.24,
+        "rel_change_pct": -34.34
+      },
+      "South Korea": {
+        "clean_pct": 2.62,
+        "legacy_pct": 1.31,
+        "diff_pp": -1.31,
+        "rel_change_pct": -50.03
+      }
+    }
+  },
+  "temporal": {
+    "date_added_min": "2008-01-01",
+    "date_added_max": "2021-09-25",
+    "days_elapsed_2021": 268,
+    "actual_2021_partial": 1498,
+    "annualized_2021_pace": 2040,
+    "annual_additions": {
+      "2008": {
+        "Movie": 1,
+        "TV Show": 1,
+        "Total": 2,
+        "TV_Share_Pct": 50.0
+      },
+      "2009": {
+        "Movie": 2,
+        "TV Show": 0,
+        "Total": 2,
+        "TV_Share_Pct": 0.0
+      },
+      "2010": {
+        "Movie": 1,
+        "TV Show": 0,
+        "Total": 1,
+        "TV_Share_Pct": 0.0
+      },
+      "2011": {
+        "Movie": 13,
+        "TV Show": 0,
+        "Total": 13,
+        "TV_Share_Pct": 0.0
+      },
+      "2012": {
+        "Movie": 3,
+        "TV Show": 0,
+        "Total": 3,
+        "TV_Share_Pct": 0.0
+      },
+      "2013": {
+        "Movie": 6,
+        "TV Show": 5,
+        "Total": 11,
+        "TV_Share_Pct": 45.45
+      },
+      "2014": {
+        "Movie": 19,
+        "TV Show": 5,
+        "Total": 24,
+        "TV_Share_Pct": 20.83
+      },
+      "2015": {
+        "Movie": 56,
+        "TV Show": 26,
+        "Total": 82,
+        "TV_Share_Pct": 31.71
+      },
+      "2016": {
+        "Movie": 253,
+        "TV Show": 176,
+        "Total": 429,
+        "TV_Share_Pct": 41.03
+      },
+      "2017": {
+        "Movie": 839,
+        "TV Show": 349,
+        "Total": 1188,
+        "TV_Share_Pct": 29.38
+      },
+      "2018": {
+        "Movie": 1236,
+        "TV Show": 412,
+        "Total": 1648,
+        "TV_Share_Pct": 25.0
+      },
+      "2019": {
+        "Movie": 1422,
+        "TV Show": 591,
+        "Total": 2013,
+        "TV_Share_Pct": 29.36
+      },
+      "2020": {
+        "Movie": 1284,
+        "TV Show": 595,
+        "Total": 1879,
+        "TV_Share_Pct": 31.67
+      },
+      "2021": {
+        "Movie": 993,
+        "TV Show": 505,
+        "Total": 1498,
+        "TV_Share_Pct": 33.71
+      }
+    },
+    "jan_aug_comparable": {
+      "2017": {
+        "total": 746,
+        "movies": 526,
+        "tv_shows": 220,
+        "tv_share_pct": 29.49
+      },
+      "2018": {
+        "total": 995,
+        "movies": 768,
+        "tv_shows": 227,
+        "tv_share_pct": 22.81
+      },
+      "2019": {
+        "total": 1228,
+        "movies": 854,
+        "tv_shows": 374,
+        "tv_share_pct": 30.46
+      },
+      "2020": {
+        "total": 1221,
+        "movies": 849,
+        "tv_shows": 372,
+        "tv_share_pct": 30.47
+      },
+      "2021": {
+        "total": 1315,
+        "movies": 875,
+        "tv_shows": 440,
+        "tv_share_pct": 33.46
+      }
+    },
+    "yoy_2021_vs_2020_jan_aug_pct": 7.7,
+    "yoy_2021_vs_2019_jan_aug_pct": 7.08
+  },
+  "cadence": {
+    "overall_day1_pct": 25.16,
+    "overall_day15_pct": 7.81,
+    "overall_friday_pct": 28.39,
+    "fresh_same_year_n": 3239,
+    "fresh_day1_pct": 9.2,
+    "fresh_friday_pct": 43.32,
+    "back_catalog_2plus_n": 3956,
+    "back_day1_pct": 37.74,
+    "back_friday_pct": 18.73,
+    "median_lag_movie": 2.0,
+    "iqr_lag_movie": [
+      0.0,
+      7.0
+    ],
+    "median_lag_tv": 0.0,
+    "iqr_lag_tv": [
+      0.0,
+      2.0
+    ]
+  },
+  "content_profile": {
+    "movie_runtime_median": 98.0,
+    "movie_runtime_mean": 99.6,
+    "movie_runtime_iqr": [
+      87.0,
+      114.0
+    ],
+    "movie_runtime_min": 3,
+    "movie_runtime_max": 312,
+    "tv_1_season_pct": 66.99,
+    "tv_le2_seasons_pct": 82.88,
+    "tv_ge5_seasons_pct": 6.13,
+    "tv_max_seasons": 17,
+    "runtime_by_country": {
+      "India": {
+        "count": 926,
+        "median": 127.0,
+        "mean": 126.5,
+        "iqr": 31.0
+      },
+      "Nigeria": {
+        "count": 87,
+        "median": 105.0,
+        "mean": 106.7,
+        "iqr": 17.0
+      },
+      "Spain": {
+        "count": 129,
+        "median": 101.0,
+        "mean": 101.8,
+        "iqr": 18.0
+      },
+      "Egypt": {
+        "count": 98,
+        "median": 101.0,
+        "mean": 108.1,
+        "iqr": 19.0
+      },
+      "Japan": {
+        "count": 85,
+        "median": 99.0,
+        "mean": 97.9,
+        "iqr": 20.0
+      },
+      "United Kingdom": {
+        "count": 382,
+        "median": 97.0,
+        "mean": 95.4,
+        "iqr": 22.8
+      },
+      "France": {
+        "count": 149,
+        "median": 96.0,
+        "mean": 97.1,
+        "iqr": 17.0
+      },
+      "United States": {
+        "count": 2364,
+        "median": 93.0,
+        "mean": 92.0,
+        "iqr": 23.0
+      },
+      "Mexico": {
+        "count": 86,
+        "median": 92.0,
+        "mean": 89.2,
+        "iqr": 27.0
+      },
+      "Canada": {
+        "count": 187,
+        "median": 91.0,
+        "mean": 87.7,
+        "iqr": 15.0
+      }
+    },
+    "maturity_by_type": {
+      "Movie": {
+        "Adult (17+)": 46.67,
+        "General / Young Kids": 4.86,
+        "Older Kids / Family": 15.85,
+        "Teen (13-14+)": 31.27,
+        "Unrated / Unknown": 1.35
+      },
+      "TV Show": {
+        "Adult (17+)": 42.88,
+        "General / Young Kids": 10.09,
+        "Older Kids / Family": 19.4,
+        "Teen (13-14+)": 27.36,
+        "Unrated / Unknown": 0.26
+      }
+    },
+    "adult_plus_teen_pct": 75.6
+  },
+  "geography": {
+    "unique_countries": 122,
+    "coproduction_pct_of_known": 16.48,
+    "top12_country_specialization": {
+      "United States": {
+        "Movie": 2751,
+        "TV Show": 938,
+        "Total": 3689,
+        "TV_Share_Pct": 25.4,
+        "Movie_Share_Pct": 74.6
+      },
+      "India": {
+        "Movie": 961,
+        "TV Show": 84,
+        "Total": 1045,
+        "TV_Share_Pct": 8.0,
+        "Movie_Share_Pct": 92.0
+      },
+      "United Kingdom": {
+        "Movie": 534,
+        "TV Show": 272,
+        "Total": 806,
+        "TV_Share_Pct": 33.7,
+        "Movie_Share_Pct": 66.3
+      },
+      "Canada": {
+        "Movie": 319,
+        "TV Show": 126,
+        "Total": 445,
+        "TV_Share_Pct": 28.3,
+        "Movie_Share_Pct": 71.7
+      },
+      "France": {
+        "Movie": 303,
+        "TV Show": 90,
+        "Total": 393,
+        "TV_Share_Pct": 22.9,
+        "Movie_Share_Pct": 77.1
+      },
+      "Japan": {
+        "Movie": 119,
+        "TV Show": 199,
+        "Total": 318,
+        "TV_Share_Pct": 62.6,
+        "Movie_Share_Pct": 37.4
+      },
+      "Spain": {
+        "Movie": 171,
+        "TV Show": 61,
+        "Total": 232,
+        "TV_Share_Pct": 26.3,
+        "Movie_Share_Pct": 73.7
+      },
+      "South Korea": {
+        "Movie": 61,
+        "TV Show": 170,
+        "Total": 231,
+        "TV_Share_Pct": 73.6,
+        "Movie_Share_Pct": 26.4
+      },
+      "Germany": {
+        "Movie": 182,
+        "TV Show": 44,
+        "Total": 226,
+        "TV_Share_Pct": 19.5,
+        "Movie_Share_Pct": 80.5
+      },
+      "Mexico": {
+        "Movie": 111,
+        "TV Show": 58,
+        "Total": 169,
+        "TV_Share_Pct": 34.3,
+        "Movie_Share_Pct": 65.7
+      },
+      "China": {
+        "Movie": 114,
+        "TV Show": 48,
+        "Total": 162,
+        "TV_Share_Pct": 29.6,
+        "Movie_Share_Pct": 70.4
+      },
+      "Australia": {
+        "Movie": 94,
+        "TV Show": 66,
+        "Total": 160,
+        "TV_Share_Pct": 41.2,
+        "Movie_Share_Pct": 58.8
+      }
+    },
+    "country_missingness_by_year": {
+      "2015": {
+        "n": 82,
+        "country_missing_pct": 3.66,
+        "intl_tag_all_pct": 20.73,
+        "intl_tag_known_country_pct": 21.52,
+        "intl_tag_missing_country_pct": 0.0
+      },
+      "2016": {
+        "n": 429,
+        "country_missing_pct": 4.43,
+        "intl_tag_all_pct": 43.82,
+        "intl_tag_known_country_pct": 45.85,
+        "intl_tag_missing_country_pct": 0.0
+      },
+      "2017": {
+        "n": 1188,
+        "country_missing_pct": 5.47,
+        "intl_tag_all_pct": 53.87,
+        "intl_tag_known_country_pct": 52.8,
+        "intl_tag_missing_country_pct": 72.31
+      },
+      "2018": {
+        "n": 1648,
+        "country_missing_pct": 7.22,
+        "intl_tag_all_pct": 55.46,
+        "intl_tag_known_country_pct": 55.66,
+        "intl_tag_missing_country_pct": 52.94
+      },
+      "2019": {
+        "n": 2013,
+        "country_missing_pct": 7.8,
+        "intl_tag_all_pct": 49.58,
+        "intl_tag_known_country_pct": 48.49,
+        "intl_tag_missing_country_pct": 62.42
+      },
+      "2020": {
+        "n": 1879,
+        "country_missing_pct": 5.75,
+        "intl_tag_all_pct": 47.79,
+        "intl_tag_known_country_pct": 47.77,
+        "intl_tag_missing_country_pct": 48.15
+      },
+      "2021": {
+        "n": 1498,
+        "country_missing_pct": 23.9,
+        "intl_tag_all_pct": 45.33,
+        "intl_tag_known_country_pct": 41.14,
+        "intl_tag_missing_country_pct": 58.66
+      }
+    }
+  },
+  "statistical_tests": [
+    {
+      "name": "Director Missingness vs. Content Type",
+      "test": "Chi-Square Independence",
+      "statistic": 6926.7,
+      "p_value": 0.0,
+      "effect_size_label": "Phi",
+      "effect_size": 0.887,
+      "finding": "TV Shows lack directors 91.4% of the time vs 3.1% for Movies (structural, non-MCAR)."
+    },
+    {
+      "name": "1st-of-Month Drop vs. Catalog Age (Fresh vs. 2+ yr)",
+      "test": "Chi-Square Independence",
+      "statistic": 774.3,
+      "p_value": 2.0442967720616332e-170,
+      "effect_size_label": "Phi",
+      "effect_size": 0.328,
+      "finding": "Back-catalog titles drop on Day 1 at 4.1x the rate of fresh releases (37.7% vs 9.2%)."
+    },
+    {
+      "name": "Friday Release vs. Catalog Age (Fresh vs. 2+ yr)",
+      "test": "Chi-Square Independence",
+      "statistic": 513.4,
+      "p_value": 1.1679504376392376e-113,
+      "effect_size_label": "Phi",
+      "effect_size": 0.267,
+      "finding": "Same-year releases launch on Fridays 2.3x as often as back-catalog titles (43.3% vs 18.8%)."
+    },
+    {
+      "name": "Movie Runtime: India vs. United States",
+      "test": "Mann-Whitney U",
+      "statistic": 1863944.5,
+      "p_value": 1.7397631918962727e-216,
+      "effect_size_label": "|Rank-Biserial r|",
+      "effect_size": 0.703,
+      "finding": "Indian movies are markedly longer (median 127 vs 93 min)."
+    },
+    {
+      "name": "Catalog Acquisition Lag: Movies vs. TV Shows",
+      "test": "Mann-Whitney U",
+      "statistic": 10431676.0,
+      "p_value": 6.26939923528636e-101,
+      "effect_size_label": "|Rank-Biserial r|",
+      "effect_size": 0.278,
+      "finding": "TV Shows arrive fresher (median lag 0 yr, IQR 0-2) than Movies (median 2 yr, IQR 0-7)."
+    },
+    {
+      "name": "2021 Country Missingness Surge (2021 vs. 2015-2020)",
+      "test": "Chi-Square Independence",
+      "statistic": 435.1,
+      "p_value": 1.2409811043425818e-96,
+      "effect_size_label": "Phi",
+      "effect_size": 0.223,
+      "finding": "Missing country jumped 3.7x in 2021 (23.9% vs 6.5%), biasing naive regional trends."
+    },
+    {
+      "name": "2021 Missing-Country International Skew",
+      "test": "Chi-Square Independence",
+      "statistic": 33.0,
+      "p_value": 9.038529997970745e-09,
+      "effect_size_label": "Phi",
+      "effect_size": 0.149,
+      "finding": "In 2021, missing-country rows are 58.7% international-tagged vs 41.1% for known-country rows."
+    },
+    {
+      "name": "Format Specialization: South Korea vs. India",
+      "test": "Chi-Square Independence",
+      "statistic": 505.8,
+      "p_value": 5.1534541341116425e-112,
+      "effect_size_label": "Phi",
+      "effect_size": 0.63,
+      "finding": "South Korea is 73.6% TV Shows vs 8.0% for India; legacy dropna() halved Korea's share."
+    },
+    {
+      "name": "Audience Maturity Tier vs. Content Type",
+      "test": "Chi-Square Independence",
+      "statistic": 129.9,
+      "p_value": 4.0299363974172626e-27,
+      "effect_size_label": "Cramer's V",
+      "effect_size": 0.121,
+      "finding": "TV Shows skew more toward Kids/Family (29.5% vs 20.7%) while Movies skew slightly more Adult/Teen."
+    }
+  ]
+}
